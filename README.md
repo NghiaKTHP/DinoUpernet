@@ -62,9 +62,9 @@ ConvertedDataset/
 | ID | Name       | Color   |
 |----|------------|---------|
 | 0  | background | Black   |
-| 1  | Laser      | Red     |
-| 2  | Metal      | Green   |
-| 3  | Point      | Blue    |
+| 1  | Class1     | Red     |
+| 2  | Class2     | Green   |
+| 3  | Class3     | Blue    |
 
 Pixels with label `255` are ignored during training and evaluation.
 
