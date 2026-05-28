@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.claude
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Datasets & data files
+ADEChallengeData2016/
+Dataset/
+CombineDataset/
+ConvertedDataset/
+ConvertedDatasetPoint/
+LaserMetalDataset/
+LaserMetalDataset_Converted/
+ADEChallengeData2016/
+
+# Model outputs & checkpoints
+checkpoints/
+InferenceOutput/
+Old/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+class.txt
+
+# Logs
+logs/
+runs/
+*.log
+wandb/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.tmp
+*.bak
+
+#Not use
+combine_dataset.py
+convert_back_dataset.py
+convert_dataset.py
